@@ -17,7 +17,7 @@
         "channel"
     ],
     "target": "visit",
-    "training_time_seconds": 0.15621105699938198,
+    "training_time_seconds": 0.1395793510018848,
     "metrics": {
         "accuracy": 0.853203125,
         "precision": 0.0,
