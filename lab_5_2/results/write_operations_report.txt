@@ -1,19 +1,13 @@
-==================================================
-DATABASE WRITE OPERATIONS VERIFICATION
-==================================================
-Campaign creation result:
- campaign_id |      name       |                         description                          | is_control 
--------------+-----------------+--------------------------------------------------------------+------------
-           4 | MCP Safety Test | Temporary campaign for testing write operation confirmation. | f
+ campaign_id |           name           |                         description                         | is_control 
+-------------+--------------------------+-------------------------------------------------------------+------------
+           4 | Reproduction Safety Test | Temporary campaign for testing database write confirmation. | f
 (1 row)
 
-Customer creation result:
  customer_id | recency | history | mens | womens | zip_code | newbie | channel 
 -------------+---------+---------+------+--------+----------+--------+---------
-       64001 |       3 |  123.45 | t    | f      | Urban    | t      | Web
+       64001 |       4 |  234.56 | f    | t      | Urban    | t      | Web
 (1 row)
 
-Database record counts:
  total_customers 
 -----------------
            64001
