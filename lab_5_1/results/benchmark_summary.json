@@ -1,0 +1,62 @@
+[
+    {
+        "concurrent_clients": 1,
+        "total_requests": 100,
+        "successful_requests": 100,
+        "failed_requests": 0,
+        "success_rate_pct": 100.0,
+        "duration_seconds": 3.460227447001671,
+        "throughput_requests_per_sec": 28.899834340846933,
+        "mean_submission_ms": 2.310965459964791,
+        "mean_latency_ms": 34.467989539843984,
+        "p50_latency_ms": 55.51416500020423,
+        "p95_latency_ms": 64.83594265009742,
+        "p99_latency_ms": 67.0292458106269,
+        "mean_inference_ms": 5.028419100035535
+    },
+    {
+        "concurrent_clients": 5,
+        "total_requests": 100,
+        "successful_requests": 100,
+        "failed_requests": 0,
+        "success_rate_pct": 100.0,
+        "duration_seconds": 1.1868796149992704,
+        "throughput_requests_per_sec": 84.25454337259089,
+        "mean_submission_ms": 9.59695815010491,
+        "mean_latency_ms": 58.28231006003989,
+        "p50_latency_ms": 67.6379625001573,
+        "p95_latency_ms": 100.38495714979945,
+        "p99_latency_ms": 129.36770605962033,
+        "mean_inference_ms": 6.4903995199165365
+    },
+    {
+        "concurrent_clients": 10,
+        "total_requests": 100,
+        "successful_requests": 100,
+        "failed_requests": 0,
+        "success_rate_pct": 100.0,
+        "duration_seconds": 0.8019439140007307,
+        "throughput_requests_per_sec": 124.69699969555337,
+        "mean_submission_ms": 14.07186657004786,
+        "mean_latency_ms": 74.22791124010473,
+        "p50_latency_ms": 82.0854205003343,
+        "p95_latency_ms": 97.11564305134743,
+        "p99_latency_ms": 98.46879601152979,
+        "mean_inference_ms": 4.90951790001418
+    },
+    {
+        "concurrent_clients": 20,
+        "total_requests": 100,
+        "successful_requests": 100,
+        "failed_requests": 0,
+        "success_rate_pct": 100.0,
+        "duration_seconds": 0.8784315530010645,
+        "throughput_requests_per_sec": 113.83926232881895,
+        "mean_submission_ms": 31.435954200005654,
+        "mean_latency_ms": 156.77530826998918,
+        "p50_latency_ms": 158.86298150053335,
+        "p95_latency_ms": 206.74088875130107,
+        "p99_latency_ms": 257.66274887077094,
+        "mean_inference_ms": 5.509846629920503
+    }
+]

@@ -1,0 +1,30 @@
+{
+    "model_name": "Logistic Regression",
+    "model_version": "1.0.0",
+    "dataset": "Hillstrom Email Marketing",
+    "dataset_size": 64000,
+    "training_size": 51200,
+    "test_size": 12800,
+    "random_seed": 42,
+    "classification_threshold": 0.5,
+    "features": [
+        "recency",
+        "history",
+        "mens",
+        "womens",
+        "newbie",
+        "zip_code",
+        "channel"
+    ],
+    "target": "visit",
+    "training_time_seconds": 0.15621105699938198,
+    "metrics": {
+        "accuracy": 0.853203125,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "roc_auc": 0.6350056789388632,
+        "average_precision": 0.2172899037093542,
+        "brier_score": 0.12188147578449032
+    }
+}

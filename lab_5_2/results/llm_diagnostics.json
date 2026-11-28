@@ -1,0 +1,30 @@
+{
+    "model": "qwen2.5:3b",
+    "runtime": "Ollama",
+    "context_length": 2048,
+    "max_generated_tokens": 128,
+    "cpu_threads": 2,
+    "api_available": true,
+    "model_available": true,
+    "text_generation": true,
+    "tool_calling": true,
+    "ollama_version": "0.40.18",
+    "generated_text": "Website visit rate measures the percentage of people who visit a website, while the purchase conversion rate measures the percentage of visitors who make a purchase.",
+    "generation_time_seconds": 7.331792377000056,
+    "generated_tokens": 29,
+    "tokens_per_second": 5.616753419682847,
+    "model_load_time_seconds": 0.001998269,
+    "tool_calls": [
+        {
+            "id": "call_5h2psoxr",
+            "function": {
+                "index": 0,
+                "name": "get_campaign_statistics",
+                "arguments": {
+                    "campaign_id": 2
+                }
+            }
+        }
+    ],
+    "tool_response_time_seconds": 11.664379657000154
+}

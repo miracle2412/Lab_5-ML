@@ -1,0 +1,226 @@
+[
+    {
+        "tool": "list_campaigns",
+        "arguments": {},
+        "result": {
+            "total_campaigns": 3,
+            "campaigns": [
+                {
+                    "campaign_id": 1,
+                    "name": "No E-Mail",
+                    "description": "Experimental control group.",
+                    "is_control": true
+                },
+                {
+                    "campaign_id": 2,
+                    "name": "Mens E-Mail",
+                    "description": "Men's merchandise email campaign.",
+                    "is_control": false
+                },
+                {
+                    "campaign_id": 3,
+                    "name": "Womens E-Mail",
+                    "description": "Women's merchandise email campaign.",
+                    "is_control": false
+                }
+            ]
+        }
+    },
+    {
+        "tool": "search_customers",
+        "arguments": {
+            "min_history": 500,
+            "channel": "Web",
+            "limit": 3
+        },
+        "result": {
+            "total_matches": 2456,
+            "returned_customers": 3,
+            "customers": [
+                {
+                    "customer_id": 52861,
+                    "recency": 1,
+                    "history": 3040.2,
+                    "mens": false,
+                    "womens": true,
+                    "zip_code": "Urban",
+                    "newbie": true,
+                    "channel": "Web"
+                },
+                {
+                    "customer_id": 61448,
+                    "recency": 1,
+                    "history": 2859.63,
+                    "mens": true,
+                    "womens": true,
+                    "zip_code": "Urban",
+                    "newbie": true,
+                    "channel": "Web"
+                },
+                {
+                    "customer_id": 27224,
+                    "recency": 7,
+                    "history": 2816.01,
+                    "mens": false,
+                    "womens": true,
+                    "zip_code": "Surburban",
+                    "newbie": true,
+                    "channel": "Web"
+                }
+            ]
+        }
+    },
+    {
+        "tool": "get_customer_details",
+        "arguments": {
+            "customer_id": 1
+        },
+        "result": {
+            "found": true,
+            "customer": {
+                "customer_id": 1,
+                "recency": 10,
+                "history": 142.44,
+                "mens": true,
+                "womens": false,
+                "zip_code": "Surburban",
+                "newbie": false,
+                "channel": "Phone"
+            },
+            "campaign_history": [
+                {
+                    "campaign": "Womens E-Mail",
+                    "visited": false,
+                    "converted": false,
+                    "revenue": 0.0
+                }
+            ]
+        }
+    },
+    {
+        "tool": "get_campaign_statistics",
+        "arguments": {
+            "campaign_id": 2
+        },
+        "result": {
+            "found": true,
+            "campaign": {
+                "campaign_id": 2,
+                "name": "Mens E-Mail",
+                "description": "Men's merchandise email campaign.",
+                "is_control": false
+            },
+            "customers": 21307,
+            "website_visits": 3894,
+            "conversions": 267,
+            "visit_rate_pct": 18.2757,
+            "conversion_rate_pct": 1.2531,
+            "total_revenue_usd": 30311.69,
+            "average_spending_usd": 1.4226
+        }
+    },
+    {
+        "tool": "compare_campaigns",
+        "arguments": {
+            "sort_by": "visit_rate_pct"
+        },
+        "result": {
+            "ranking_metric": "visit_rate_pct",
+            "campaigns": [
+                {
+                    "found": true,
+                    "campaign": {
+                        "campaign_id": 2,
+                        "name": "Mens E-Mail",
+                        "description": "Men's merchandise email campaign.",
+                        "is_control": false
+                    },
+                    "customers": 21307,
+                    "website_visits": 3894,
+                    "conversions": 267,
+                    "visit_rate_pct": 18.2757,
+                    "conversion_rate_pct": 1.2531,
+                    "total_revenue_usd": 30311.69,
+                    "average_spending_usd": 1.4226,
+                    "visit_lift_pp": 7.659
+                },
+                {
+                    "found": true,
+                    "campaign": {
+                        "campaign_id": 3,
+                        "name": "Womens E-Mail",
+                        "description": "Women's merchandise email campaign.",
+                        "is_control": false
+                    },
+                    "customers": 21387,
+                    "website_visits": 3238,
+                    "conversions": 189,
+                    "visit_rate_pct": 15.14,
+                    "conversion_rate_pct": 0.8837,
+                    "total_revenue_usd": 23038.11,
+                    "average_spending_usd": 1.0772,
+                    "visit_lift_pp": 4.5233
+                },
+                {
+                    "found": true,
+                    "campaign": {
+                        "campaign_id": 1,
+                        "name": "No E-Mail",
+                        "description": "Experimental control group.",
+                        "is_control": true
+                    },
+                    "customers": 21306,
+                    "website_visits": 2262,
+                    "conversions": 122,
+                    "visit_rate_pct": 10.6167,
+                    "conversion_rate_pct": 0.5726,
+                    "total_revenue_usd": 13908.33,
+                    "average_spending_usd": 0.6528,
+                    "visit_lift_pp": 0.0
+                }
+            ],
+            "best_email_campaign": "Mens E-Mail"
+        }
+    },
+    {
+        "tool": "get_top_segments",
+        "arguments": {
+            "group_by": "channel",
+            "campaign_id": 2
+        },
+        "result": {
+            "group_by": "channel",
+            "campaign_id": 2,
+            "segments": [
+                {
+                    "segment": "Multichannel",
+                    "observations": 2577,
+                    "website_visits": 545,
+                    "conversions": 44,
+                    "visit_rate_pct": 21.1486,
+                    "conversion_rate_pct": 1.7074,
+                    "average_spending_usd": 1.8249
+                },
+                {
+                    "segment": "Web",
+                    "observations": 9490,
+                    "website_visits": 1845,
+                    "conversions": 123,
+                    "visit_rate_pct": 19.4415,
+                    "conversion_rate_pct": 1.2961,
+                    "average_spending_usd": 1.5218
+                },
+                {
+                    "segment": "Phone",
+                    "observations": 9240,
+                    "website_visits": 1504,
+                    "conversions": 100,
+                    "visit_rate_pct": 16.2771,
+                    "conversion_rate_pct": 1.0823,
+                    "average_spending_usd": 1.2085
+                }
+            ],
+            "interpretation": "Observed response rates, not causal uplift estimates."
+        }
+    }
+]
