@@ -18,7 +18,7 @@ BASE_URL = os.getenv(
     "http://localhost:8000"
 ).rstrip("/")
 
-POLL_INTERVAL = 0.25
+POLL_INTERVAL = 2.0
 MAX_WAIT_TIME = 30
 
 
